@@ -1,7 +1,17 @@
 # spring-2026_test-repo_9am
 
-Srping 2026
+Spring 2026
 
-repo for testing out using git/github
+## General information
+
+This repository is for testing creating repos and using git/github.
+
+## Data and fine info
+
+This is where I will fill in the data and the code diles in the repo. 
+
+## Rendered output
+
+This is where I will provide a hyperlink to the rendered pdf from any code files. 
 
 
